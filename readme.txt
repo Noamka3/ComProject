@@ -1,9 +1,9 @@
 # Compiler Design Mini-Project (Flex/Bison)
 
 **Project Members:**
-- Noam Dahan — 318821774  
-- Gal Tayeb — 207338104  
-- Noam Kadosh — 207328428  
+- Noam Dahan  
+- Gal Tayeb  
+- Noam Kadosh  
 
 ---
 
